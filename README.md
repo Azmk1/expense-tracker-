@@ -32,22 +32,60 @@ Tracking expenses is often tedious and inconsistent — many people rely on note
 
 ## Project Timeline
 [TODO: Plan what you'll build each week]
-- **Week 1**: 
+- **Week 1**:
+    * Initialize project with React + TypeScript + Vite.
+    * Set up Tailwind CSS and basic folder structure.
+    * Create a simple homepage layout. 
 - **Week 2**: 
+    * Build “Add Expense” form (title, amount, category, date).
+    * Store expenses in state (React hooks).
+    * Add ability to delete expenses.
 - **Week 3**: 
+    * Implement editing expenses.
+    * Persist expenses using LocalStorage.
+    * Add basic validation for inputs.
 - **Week 4**: 
+    * Create category filtering (Food, Transport, Rent, etc.).
+    * Add summary view (daily/weekly/monthly totals).
 - **Week 5**: 
+    * Integrate charts/graphs (Recharts or Chart.js).
+    * Show spending breakdown by category.
 - **Week 6**: 
+    * Make UI fully responsive (desktop + mobile).
+    * Polish design with Tailwind utilities.
 - **Week 7**: 
+    * Add sorting (by date, by category, by amount).
+    * Add search functionality for expenses.
 - **Week 8**: 
+    * Refactor code for scalability (custom hooks, components).
+    * Write basic unit tests (Jest + React Testing Library).
 - **Week 9**: 
+    * Deploy to Vercel.
+    * Fix deployment and build issues.
 - **Week 10**: 
+    * Document everything (README polish, screenshots, demo video).
+    * Stretch goals: experiment with Firebase/SQLite for cloud sync.
 
 ## Getting Started
-[TODO: Write installation and setup instructions]
+
+git clone https://github.com/<your-username>/expense-tracker.git
+cd expense-tracker
+
+npm install
+
+npm run dev
+
 
 ## Development Process
-[TODO: Describe your development workflow]
+Branching: Use feature branches (feature/add-expense-form, feature/charts) and merge into main.
+
+Commits: Write clear commit messages (feat: add expense form / fix: chart rendering bug).
+
+Reviews: Self-review before merging, open to PRs for feedback.
+
+Testing: Add unit tests for critical functions/components.
+
+Deployment: Auto-deployed to Vercel on merge to main.
 
 ## Architecture Decisions
 See [docs/decisions](./docs/decisions) for detailed technical decisions.
@@ -56,20 +94,29 @@ See [docs/decisions](./docs/decisions) for detailed technical decisions.
 [TODO: How can others contribute or give feedback?]
 
 ## Learning Goals
-[TODO: List 4-5 things you want to learn from this project]
-- [ ] 
-- [ ] 
-- [ ] 
-- [ ] 
-- [ ] 
+- [ ] Strengthen React + TypeScript fundamentals.
+- [ ] Implement persistent storage with LocalStorage (and explore Firebase later).
+- [ ] Gain hands-on experience with Tailwind for responsive design.
+- [ ] Practice data visualization with charting libraries.
+- [ ] Learn CI/CD basics with Vercel deployment.
 
 ## Author
-**[TODO: Your Name]**
-- GitHub: [TODO: Your GitHub profile]
-- LinkedIn: [TODO: Your LinkedIn profile]
+Azm Karim
+* GitHub: github.com/azmkarim
+* LinkedIn: linkedin.com/in/azmkarim
 
 ## License
-[TODO: Choose a license - MIT is common for open source]
+This project is licensed under the MIT License — free to use and modify.
 
 ## Acknowledgments
-[TODO: Credit any resources, tutorials, or people who helped]
+FreeCodeCamp
+* for tutorials.
+
+React Docs
+* for guidance on hooks and components.
+
+Tailwind Docs
+* for styling help.
+
+Chart.js / Recharts
+* for visualization inspiration.
